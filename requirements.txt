@@ -1,0 +1,4 @@
+yfinance
+backtrader
+pandas
+matplotlib
